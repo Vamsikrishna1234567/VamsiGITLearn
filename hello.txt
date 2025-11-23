@@ -1,0 +1,3 @@
+G
+This is second line used appending concept >>
+My code editing starts with GIT - branches concept.
